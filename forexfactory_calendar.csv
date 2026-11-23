@@ -4637,10 +4637,10 @@ Fri Nov 20 2026,15:00,USD,Medium,Revised UoM Consumer Sentiment,51.5,51.7,51.0
 Fri Nov 20 2026,15:00,USD,Medium,Revised UoM Inflation Expectations,3.7%,,4.3%
 Fri Nov 20 2026,17:00,USD,Medium,President Trump Speaks,,,
 Fri Nov 20 2026,17:15,USD,Low,FOMC Member Cook Speaks,,,
-Sun Nov 22 2026,21:45,NZD,Low,Core Retail Sales q/q,,0.8%,0.7%
-Sun Nov 22 2026,21:45,NZD,Low,Retail Sales q/q,,0.5%,-0.5%
-Sun Nov 22 2026,22:00,AUD,Low,Flash Manufacturing PMI,,,49.6
-Sun Nov 22 2026,22:00,AUD,Low,Flash Services PMI,,,48.5
+Sun Nov 22 2026,21:45,NZD,Low,Core Retail Sales q/q,1.4%,0.8%,0.8%
+Sun Nov 22 2026,21:45,NZD,Low,Retail Sales q/q,2.2%,0.5%,-0.4%
+Sun Nov 22 2026,22:00,AUD,Low,Flash Manufacturing PMI,48.7,,49.6
+Sun Nov 22 2026,22:00,AUD,Low,Flash Services PMI,46.2,,48.5
 Mon Nov 23 2026,All Day,JPY,,Bank Holiday,,,
 Mon Nov 23 2026,8:15,EUR,Medium,French Flash Manufacturing PMI,,49.8,49.5
 Mon Nov 23 2026,8:15,EUR,Medium,French Flash Services PMI,,47.4,46.2
@@ -4651,7 +4651,7 @@ Mon Nov 23 2026,9:00,EUR,Low,Flash Services PMI,,51.8,51.4
 Mon Nov 23 2026,9:30,GBP,Medium,Flash Manufacturing PMI,,53.0,52.8
 Mon Nov 23 2026,9:30,GBP,Medium,Flash Services PMI,,53.0,52.8
 Mon Nov 23 2026,13:00,GBP,Low,MPC Member Pill Speaks,,,
-Mon Nov 23 2026,13:30,CAD,Low,Corporate Profits q/q,,,
+Mon Nov 23 2026,13:30,CAD,Low,Corporate Profits q/q,,,8.7%
 Mon Nov 23 2026,14:45,USD,Medium,Flash Manufacturing PMI,,54.5,54.9
 Mon Nov 23 2026,14:45,USD,Medium,Flash Services PMI,,55.6,56.1
 Mon Nov 23 2026,21:00,USD,Low,FOMC Member Williams Speaks,,,
