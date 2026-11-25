@@ -4658,26 +4658,27 @@ Mon Nov 23 2026,14:45,USD,Medium,Flash Services PMI,54.7,55.6,56.1
 Mon Nov 23 2026,21:00,USD,Low,FOMC Member Williams Speaks,,,
 Tue Nov 24 2026,0:30,JPY,Low,Flash Manufacturing PMI,53.7,53.5,53.3
 Tue Nov 24 2026,9:00,EUR,Low,German ifo Business Climate,90.6,90.5,90.1
-Tue Nov 24 2026,11:00,GBP,Low,CBI Realized Sales,,-27,-10
+Tue Nov 24 2026,11:00,GBP,Low,CBI Realized Sales,9,-27,-10
 Tue Nov 24 2026,12:30,GBP,Low,MPC Member Greene Speaks,,,
-Tue Nov 24 2026,13:15,USD,Low,ADP Weekly Employment Change,,,23.8K
-Tue Nov 24 2026,14:00,CNY,Low,CB Leading Index m/m,,,-0.1%
-Tue Nov 24 2026,14:00,EUR,Low,Belgian NBB Business Climate,,-9.4,-9.8
-Tue Nov 24 2026,14:00,USD,Low,HPI m/m,,0.2%,0.3%
-Tue Nov 24 2026,14:00,USD,Low,S&P/CS Composite-20 HPI y/y,,2.7%,2.7%
-Tue Nov 24 2026,15:00,USD,Medium,CB Consumer Confidence,,92.4,91.7
-Tue Nov 24 2026,15:00,USD,Low,Richmond Manufacturing Index,,-2,-2
+Tue Nov 24 2026,13:15,USD,Low,ADP Weekly Employment Change,21.0K,,23.0K
+Tue Nov 24 2026,13:51,CNY,Low,CB Leading Index m/m,-0.3%,,-0.2%
+Tue Nov 24 2026,14:00,EUR,Low,Belgian NBB Business Climate,-14.7,-9.4,-9.8
+Tue Nov 24 2026,14:00,USD,Low,HPI m/m,0.0%,0.2%,0.2%
+Tue Nov 24 2026,14:00,USD,Low,S&P/CS Composite-20 HPI y/y,2.6%,2.7%,2.6%
+Tue Nov 24 2026,15:00,USD,Medium,CB Consumer Confidence,103.3,92.4,91.9
+Tue Nov 24 2026,15:00,USD,Low,Richmond Manufacturing Index,3,-2,-2
 Tue Nov 24 2026,17:25,CAD,Medium,BOC Gov Macklem Speaks,,,
 Tue Nov 24 2026,21:30,USD,Low,API Weekly Statistical Bulletin,,,
-Tue Nov 24 2026,23:50,JPY,Low,SPPI y/y,,3.6%,3.7%
-Wed Nov 25 2026,0:30,AUD,High,CPI m/m,,0.4%,0.8%
-Wed Nov 25 2026,0:30,AUD,High,CPI y/y,,4.7%,4.3%
-Wed Nov 25 2026,0:30,AUD,High,Trimmed Mean CPI m/m,,0.3%,0.3%
-Wed Nov 25 2026,0:30,AUD,Low,Construction Work Done q/q,,0.8%,-2.1%
-Wed Nov 25 2026,5:00,JPY,Low,BOJ Core CPI y/y,,2.5%,2.4%
-Wed Nov 25 2026,7:00,EUR,Low,German Final GDP q/q,,0.2%,0.2%
+Tue Nov 24 2026,23:50,JPY,Low,SPPI y/y,4.2%,3.6%,3.8%
+Wed Nov 25 2026,0:30,AUD,High,CPI m/m,0.5%,0.4%,0.8%
+Wed Nov 25 2026,0:30,AUD,High,CPI y/y,4.9%,4.7%,4.3%
+Wed Nov 25 2026,0:30,AUD,High,Trimmed Mean CPI m/m,0.5%,0.3%,0.3%
+Wed Nov 25 2026,0:30,AUD,Low,Construction Work Done q/q,0.9%,0.8%,-0.1%
+Wed Nov 25 2026,5:00,JPY,Low,BOJ Core CPI y/y,2.3%,2.5%,2.4%
+Wed Nov 25 2026,7:00,EUR,Low,German Final GDP q/q,0.1%,0.2%,0.2%
 Wed Nov 25 2026,9:00,CHF,Low,UBS Economic Expectations,,,-15.3
 Wed Nov 25 2026,Tentative,EUR,Low,German 10-y Bond Auction,,,3.37|1.1
+Wed Nov 25 2026,12:25,USD,Low,FOMC Member Bowman Speaks,,,
 Wed Nov 25 2026,13:30,USD,High,Core PCE Price Index m/m,,0.3%,0.3%
 Wed Nov 25 2026,13:30,USD,High,Prelim GDP q/q,,3.5%,3.4%
 Wed Nov 25 2026,13:30,USD,Medium,Prelim GDP Price Index q/q,,2.3%,2.3%
@@ -4687,7 +4688,7 @@ Wed Nov 25 2026,13:30,USD,Low,Personal Income m/m,,0.4%,0.2%
 Wed Nov 25 2026,13:30,USD,Low,Personal Spending m/m,,0.4%,0.5%
 Wed Nov 25 2026,13:30,USD,Low,Unemployment Claims,,201K,203K
 Wed Nov 25 2026,15:00,USD,Low,New Home Sales,,650K,676K
-Wed Nov 25 2026,15:30,USD,Low,Crude Oil Inventories,,,3.4M
+Wed Nov 25 2026,15:30,USD,Low,Crude Oil Inventories,,2.0M,3.4M
 Wed Nov 25 2026,17:00,USD,Low,Natural Gas Storage,,-19B,20B
 Wed Nov 25 2026,19:00,USD,Low,Beige Book,,,
 Thu Nov 26 2026,0:30,AUD,Low,Private Capital Expenditure q/q,,4.5%,-3.6%
@@ -4707,7 +4708,7 @@ Fri Nov 27 2026,7:45,EUR,Low,French Prelim CPI m/m,,-0.2%,0.4%
 Fri Nov 27 2026,7:45,EUR,Low,French Prelim GDP q/q,,-0.1%,-0.1%
 Fri Nov 27 2026,8:00,EUR,Low,Spanish Flash CPI y/y,,4.7%,4.9%
 Fri Nov 27 2026,8:55,EUR,Low,German Unemployment Change,,5K,4K
-Fri Nov 27 2026,Tentative,EUR,Low,Italian 10-y Bond Auction,,,
+Fri Nov 27 2026,Tentative,EUR,Low,Italian 10-y Bond Auction,,,4.49|1.6
 Fri Nov 27 2026,12:40,EUR,Low,German Buba President Nagel Speaks,,,
 Fri Nov 27 2026,13:30,CAD,Low,Current Account,,9.5B,8.8B
 Fri Nov 27 2026,13:30,USD,Low,Goods Trade Balance,,-135.9B,-135.1B
